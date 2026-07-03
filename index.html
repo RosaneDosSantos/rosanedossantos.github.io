@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Portfolio of Rosane dos Santos, Software Engineering graduate and Junior Full-Stack Developer.">
+    <title>Rosane dos Santos | Portfolio</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="profile-header">
+        <nav class="profile-nav">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 id="hero-name">Rosane dos Santos</h1>
+                <p class="hero-title">Software Engineering Graduate</p>
+                <p class="hero-title">Junior Full-Stack Developer</p>
+                <p class="hero-tagline">Love. Code. Progress. </p>
+                <a class="btn-cv" href="cv/Rosane Dos Santos CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+            </div>  
+        </section>
+        
+        <section id="about" class="about-me">
+            <h2 id="about-title">About Me</h2>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p> I graduated in Software Engineering from Centro Universitário da Grande Dourados (UNIGRAN - EAD) in 2025. In January 2026, I joined the Leep Talent bootcamp, where I strengthened my practical skills in HTML, CSS, JavaScript, SQL and C#.</p>
+                
+                    <p> My university degree, was mainly focused on theoretical foundations, helping me to understand how software systems are designed and structured.</p>
+                    <p>For my final university project, I developed a full-stack recipe-sharing platform called “Nossas Receitas”, where users can register, share recipes, comment, add favourites and download content, with an admin system to review and approve submissions.</p>
+                    <p>After graduating, I also built a live business website for a fencing company, including an administrative panel to manage projects, images and customer messages. </p>
+                    <p>Over the past years, I have worked in different environments, including logistics, food production and customer service. These experiences helped me develop discipline, organisation and the ability to work under pressure.</p>
+                    <p> I am trully passionate about what I have been learning, and I am motivated to continue learning and improving as I start my career in software development.</p>
+
+                </div>
+                <img src="img/id-rosane.jpeg" alt="Profile photo of Rosane dos Santos" class="about-photo" />
+            </div>
+        </section>
+        
+        <section id="projects" class="project-card">
+            <h2>Projects</h2>
+
+            <section class="projects-grid">
+                <section class="project">
+                    <h3>M Fencing &amp; More</h3>
+                    <p>   Designed and developed a complete company website and internal management system using PHP, MySQL, HTML, CSS and JavaScript. The platform includes a public-facing website and a secure administrator area with login-based authentication, enabling project creation, image uploads and full CRUD functionality for content management. Applied MVC principles to organise system structure and implemented relational database design for dynamic content handling. The system is deployed in a live production environment, with ongoing maintenance and digital administration. </p>
+                    <p><strong>Tech:</strong> PHP, MySQL, JavaScript, HTML, CSS</p>
+                    <a class="btn-project" href="https://mfencingandmore.co.uk" target="_blank" rel="noreferrer">Live Demo</a>
+                    <button class="open-gallery-btn" data-project="mfencing">View Admin Images</button>
+                </section>
+
+                <section class="project">
+                    <h3>Nossas Receitas</h3>
+                    <p>An academic full-stack recipe sharing web application using PHP (MVC), MySQL, JavaScript, HTML, CSS. Designed and implemented a relational database schema and developed full CRUD functionality for user-generated content.  Implemented authentication and role-based access control to manage user permissions and content moderation workflows. Applied MVC architecture to ensure separation of concerns and produced system documentation alongside basic unit testing for core components.</p>
+                    <p><strong>Tech:</strong> PHP, MySQL, JavaScript, HTML, CSS</p>
+                    <button class="open-gallery-btn" data-project="receitas">View Images</button>
+                </section>
+
+                <section class="project">
+                    <h3>Weather Dashboard</h3>
+                    <p>A full-stack weather application that integrates the Open Weather API to display real-time weather data and 5 days forecast, with a C# backend and SQL database to manage favourite cities and home town.</p>
+                    <p>This project started during the Leep Talent Bootcamp, where we built a simple weather application to practise working with APIs, JavaScript, HTML and CSS. AS the bootcamp progressed and we learned C# and SQL, I continued working in the project and expanded its functionality. I added more information from the API, such as weather icons, additional weather details and 5 days forecast.</p>
+                    <p>To extend the project further, I implemented a backend using C# .NET and created a SQL database to store favourite cities and a home town. Through a REST API, the frontend communicates with backend, allowing users to save favourite locations, set a home town and manage their saved cities through a CRUD system.</p>
+                    <p><strong>Tech:</strong> C#, MySQL, JavaScript, HTML, CSS</p>
+                    <button class="open-gallery-btn" data-project="weather">View Images</button>
+                </section>
+            </section>
+        </section>
+
+        <section id="skills" class="section-skills">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>C#</li>
+                <li>MySQL</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Trello</li>
+                <li>MVC</li>
+    
+
+            </ul>
+        </section>
+    
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+        
+            <p>Email: <a href="mailto:rosanedossantos1211@gmail.com">rosanedossantos1211@gmail.com</a></p>
+
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/rosane-dos-santos12/"target="_blank"rel="noreferrer"> View my LinkedIn profile </a></p>
+
+            <p>GitHub:<a href="https://github.com/RosaneDosSantos"target="_blank"rel="noreferrer"> View my GitHub profile</a></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Rosane dos Santos</p>
+    </footer>
+    <div id="galleryModal" class="gallery-modal hidden" aria-hidden="true">
+    <div class="gallery-modal-content">
+        <button id="closeGalleryModal" class="close-gallery-btn" type="button" aria-label="Close gallery">✕</button>
+
+        <h3 id="galleryTitle">Project Images</h3>
+
+        <div class="gallery-slider">
+            <button id="prevSlide" class="gallery-arrow left" type="button" aria-label="Previous image">❮</button>
+
+            <div class="gallery-slide-wrapper">
+                <img id="galleryCurrentImage" src="" alt="" class="gallery-current-image">
+            </div>
+
+            <button id="nextSlide" class="gallery-arrow right" type="button" aria-label="Next image">❯</button>
+        </div>
+
+        <div id="galleryDots" class="gallery-dots"></div>
+    </div>
+</div>
+    <script src="script.js"></script> 
+</body>
+</html>
